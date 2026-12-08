@@ -21,7 +21,7 @@
 
 # Getting started
 
-The library is a thin JSON-RPC 2.0 client for the Broker API. Methods, their parameters and results are described in the API documentation in the admin panel: **Broker → API → Documentation**. Any of them is called with `call()`.
+The library is a thin JSON-RPC 2.0 client for the Broker API. Methods, their parameters and results are described in the API documentation. Any of them is called with `call()`.
 
 Requires PHP 8.1 or newer with the `curl` and `json` extensions.
 
